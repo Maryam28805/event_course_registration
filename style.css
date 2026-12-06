@@ -1,0 +1,81 @@
+/* ===== Global styles ===== */
+:root {
+  --navy: #14213d;
+  --blue: #3157d5;
+  --light-bg: #f5f7fc;
+  --text: #202a3b;
+  --muted: #697386;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--text); background: #fff; }
+.site-navbar { background: var(--navy); }
+.navbar-brand { letter-spacing: .3px; }
+.navbar-brand span { color: #91a9ff; }
+.nav-link { color: rgba(255,255,255,.82) !important; }
+.nav-link:hover, .nav-link.active { color: #fff !important; }
+
+/* ===== Hero section ===== */
+.hero-section {
+  color: #fff;
+  background: radial-gradient(circle at 85% 20%, #4567df 0, transparent 34%), linear-gradient(120deg, #14213d, #253f82);
+  padding: 35px 0 55px;
+}
+.eyebrow { color: #5873d9; font-size: .75rem; font-weight: 800; letter-spacing: 1.5px; }
+.hero-section .eyebrow { color: #b8c7ff; }
+.hero-section h1 span { color: #a9bcff; }
+.hero-card { padding: 30px; border: 1px solid rgba(255,255,255,.25); border-radius: 22px; background: rgba(255,255,255,.10); backdrop-filter: blur(8px); }
+.hero-icon { font-size: 2.2rem; color: #c5d1ff; }
+.hero-stats { display: flex; gap: 35px; margin-top: 28px; }
+.hero-stats div { display: flex; flex-direction: column; }
+.hero-stats strong { font-size: 1.7rem; }
+.hero-stats span { color: #d5ddfa; font-size: .85rem; }
+
+/* ===== Opportunity cards ===== */
+.section-space { padding: 75px 0; }
+.search-wrap { width: min(100%, 330px); }
+.opportunity-card { height: 100%; border: 1px solid #e8ebf3; border-radius: 18px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.opportunity-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(28,45,90,.10); }
+.card-band { height: 9px; background: linear-gradient(90deg, #3157d5, #8b9ff0); }
+.card-body-custom { padding: 23px; }
+.category-pill { display: inline-block; padding: 5px 10px; border-radius: 30px; color: #3157d5; background: #edf1ff; font-size: .72rem; font-weight: 700; }
+.opportunity-meta { color: var(--muted); font-size: .88rem; }
+.btn-filter { border: 1px solid #dce2f1; color: #44516a; border-radius: 30px; padding: 8px 18px; }
+.btn-filter.active, .btn-filter:hover { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+/* ===== Registration section ===== */
+.registration-section { background: var(--light-bg); }
+.info-panel { padding: 22px; border-radius: 15px; background: #e9eeff; color: #263b78; }
+.info-panel li { margin-top: 8px; }
+.form-card, .registrations-panel { background: #fff; border: 1px solid #e8ebf3; border-radius: 18px; padding: 28px; box-shadow: 0 10px 30px rgba(28,45,90,.05); }
+.form-control, .form-select { min-height: 46px; border-color: #dce2ed; }
+textarea.form-control { min-height: auto; }
+.form-control:focus, .form-select:focus { border-color: #7890ed; box-shadow: 0 0 0 .2rem rgba(49,87,213,.12); }
+.registrations-panel { padding: 20px 25px; }
+.registration-item { padding: 14px 0; }
+
+/* ===== Footer and theme ===== */
+.site-footer { background: var(--navy); color: #d9e0f4; }
+.site-footer a { color: #fff; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+body.dark-mode { background: #111827; color: #e5e7eb; }
+body.dark-mode .section-space:not(.registration-section) { background: #111827; }
+body.dark-mode .registration-section { background: #172033; }
+body.dark-mode .opportunity-card, body.dark-mode .form-card, body.dark-mode .registrations-panel { background: #202b40; border-color: #34415a; color: #e5e7eb; }
+body.dark-mode .text-secondary, body.dark-mode .opportunity-meta { color: #b8c2d5 !important; }
+body.dark-mode .form-control, body.dark-mode .form-select { background: #172033; color: #fff; border-color: #46536b; }
+body.dark-mode .info-panel { background: #26375f; color: #e4eaff; }
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 767.98px) {
+  .hero-section { padding: 20px 0 40px; }
+  .hero-section h1 { font-size: 2.45rem; }
+  .section-space { padding: 52px 0; }
+  .hero-card { padding: 23px; }
+  .form-card { padding: 20px; }
+}
+@media (max-width: 380px) {
+  .hero-section h1 { font-size: 2.1rem; }
+  .hero-section .btn { width: 100%; margin: 0 0 10px !important; }
+  .hero-stats { gap: 22px; }
+}
